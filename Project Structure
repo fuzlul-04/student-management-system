@@ -1,0 +1,9 @@
+student_management
+│
+├── db.php
+├── index.php
+├── add_student.php
+├── insert.php
+├── edit_student.php
+├── update.php
+└── delete.php
